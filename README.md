@@ -66,7 +66,7 @@
 
 QuelLLM provides a French-language platform for comparing and deploying open-weight large language models locally. It offers tools like a configurator, catalogue, cost calculator, and extensive guides to help users select, install, and run LLMs on personal hardware, emphasizing privacy and self‑hosting.
 
-**Areas:** LLM · Local AI · AI kits · RAG
+**Areas:** LLM · Local AI · AI kits · RAG · Open‑source · Hardware guides
 
 ## QuelLLM on APIs.io
 
@@ -112,37 +112,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://quelllm.fr)
 - [Documentation](https://quelllm.fr/api/)
+- [Getting started](https://quelllm.fr/guides)
 - [Terms of service](https://quelllm.fr/mentions-legales)
 - [Privacy policy](https://quelllm.fr/politique-de-confidentialite)
 
 ## API Evangelist rating
 
-**Kin Score 30.4** — thin · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 21.9** — emerging · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 48.2 |
-| Contract quality | 45.0 |
-| Contract governance | 79.1 |
+| Discoverability | 57.1 |
+| Contract quality | 20.2 |
+| Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 9.5 |
+| Developer ergonomics | 27.9 |
 | Access clarity | 17.0 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 18.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
