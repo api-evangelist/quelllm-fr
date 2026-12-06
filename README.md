@@ -81,6 +81,12 @@ Everything profiled for QuelLLM is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [quelllm-fr-mcp.yml](https://apis.io/servers/quelllm-fr/quelllm-fr-mcp-yml/)
+
 #### JSON Schema (2)
 
 The data models the API reads and writes.
@@ -113,7 +119,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://quelllm.fr)
 - [Documentation](https://quelllm.fr/api/)
 - [Getting started](https://quelllm.fr/guides)
-- [Support](https://quelllm.fr/contact)
 - [Terms of service](https://quelllm.fr/mentions-legales)
 - [Privacy policy](https://quelllm.fr/politique-de-confidentialite)
 
