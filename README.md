@@ -113,6 +113,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://quelllm.fr)
 - [Documentation](https://quelllm.fr/api/)
 - [Getting started](https://quelllm.fr/guides)
+- [Support](https://quelllm.fr/contact)
 - [Terms of service](https://quelllm.fr/mentions-legales)
 - [Privacy policy](https://quelllm.fr/politique-de-confidentialite)
 
