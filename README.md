@@ -66,7 +66,7 @@
 
 QuelLLM provides a French-language platform for comparing and deploying open-weight large language models locally. It offers tools like a configurator, catalogue, cost calculator, and extensive guides to help users select, install, and run LLMs on personal hardware, emphasizing privacy and self‑hosting.
 
-**Areas:** LLM · Local AI · AI kits · RAG · Open‑source · Hardware guides
+**Areas:** LLM · Local AI · AI Kits · RAG · Open Source · Hardware guides
 
 ## QuelLLM on APIs.io
 
@@ -118,18 +118,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 21.9** — emerging · rubric 0.28.0 · scored 2026-11-26
+**Kin Score 22.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 20.2 |
+| Discoverability | 64.3 |
+| Contract quality | 22.6 |
 | Contract governance | 22.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 27.9 |
+| Developer ergonomics | 23.2 |
 | Access clarity | 17.0 |
 
-**Agent readiness 18.0** — agent-aware
+**Agent readiness 15.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -143,7 +143,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -155,6 +155,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
